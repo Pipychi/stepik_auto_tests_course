@@ -9,7 +9,7 @@ try:
 
     # Ваш код, который заполняет обязательные поля
     first_name = browser.find_element(By.CSS_SELECTOR, ".first_block input.first")
-    first_name.send_keys("Petr")
+    first_name.send_keys("Frans")
 
     last_name = browser.find_element(By.CSS_SELECTOR, ".first_block input.second")
     last_name.send_keys("Petrov")
