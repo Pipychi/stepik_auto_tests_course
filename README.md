@@ -1,2 +1,5 @@
-# stepik_auto_tests_course
-homework stepik 
+"# Selenium Registration Tests" 
+"Testing of registration forms (2 forms to fill out) using Selenium WebDriver" 
+"" 
+"## Run test:" 
+"python test.py" 
