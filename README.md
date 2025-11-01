@@ -1,5 +1,2 @@
-"# Selenium Registration Tests" 
-"Testing of registration forms (2 forms to fill out) using Selenium WebDriver" 
-"" 
-"## Run test:" 
-"python test.py" 
+Этот репозиторий создан для хранения дз по курсу автоматизация тестирования на степике: https://stepik.org/course/575.
+"# Selenium Registration Tests"  echo "Testing registration forms with Selenium WebDriver"  echo ""  echo "## Run test:"  echo "python test.py" 
